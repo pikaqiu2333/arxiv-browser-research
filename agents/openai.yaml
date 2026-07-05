@@ -1,0 +1,6 @@
+interface:
+  display_name: "arXiv Browser Research"
+  short_description: "Fallback arXiv browser workflow"
+  default_prompt: "Use $arxiv-browser-research to collect structured arXiv papers for a research topic."
+policy:
+  allow_implicit_invocation: true
